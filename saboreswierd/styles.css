@@ -1,0 +1,75 @@
+/* Fuente y estilo base */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 500px;
+}
+
+/* Título */
+h1 {
+  text-align: center;
+  color: #ff7043;
+  margin-bottom: 1.5rem;
+}
+
+/* Labels y inputs */
+label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #ff7043;
+}
+
+/* Botón */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background: #ff7043;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #e64a19;
+}
+
+.error-message {
+  color: #b00020;
+  font-weight: bold;
+  margin-bottom: 1em;
+  text-align: center;
+}

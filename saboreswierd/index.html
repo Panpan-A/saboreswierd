@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta de Sabores Raros</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+    <h1>🍧 Encuesta de Sabores Raros</h1>
+    <p>Responde las siguientes preguntas sobre sabores extraños que hayas probado o quieras probar.</p>
+
+    <!-- Mensaje de error -->
+    <div id="errorMsg" class="error-message"></div>
+
+    <form id="surveyForm">
+      <label for="p1">1. ¿Cuál es el sabor más raro que has probado?</label>
+      <input type="text" id="p1" name="p1" required>
+
+      <label for="p2">2. ¿que sabor o combinacion de sabores fue?</label>
+      <input type="text" id="p2" name="p2" required>
+
+      <label for="p3">3. ¿Lo volverías a probar?</label>
+      <input type="text" id="p3" name="p3" required>
+
+      <label for="p4">4. ¿Qué tan agradable fue la experiencia? (1-10)</label>
+      <input type="number" id="p4" name="p4" min="1" max="10" required>
+
+      <label for="p5">5. ¿Qué platillo o bebida raro te gustaría probar?</label>
+      <input type="text" id="p5" name="p5" required>
+
+      <label for="p6">6. ¿Qué tipo de sabor prefieres? (dulce, salado, picante, etc.)</label>
+      <input type="text" id="p6" name="p6" required>
+
+      <label for="p7">7. ¿Que tan seguido comes cosas raras?</label>
+      <input type="text" id="p7" name="p7" required>
+
+      <label for="p8">8. ¿Has probado combinaciones raras de sabores?</label>
+      <input type="text" id="p8" name="p8" required>
+
+      <label for="p9">9. Si respondiste sí, menciona una combinación que recuerdes.</label>
+      <textarea id="p9" name="p9"></textarea>
+
+      <label for="p10">10. ¿Qué tan dispuesto estás a seguir explorando nuevos sabores? (1-10)</label>
+      <input type="number" id="p10" name="p10" min="1" max="10" required>
+
+      <button type="submit">Enviar Encuesta</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
